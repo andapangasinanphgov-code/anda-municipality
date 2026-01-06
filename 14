@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Anda Municipality</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+:root{
+  --primary:#0b5ed7;
+  --dark:#083a8f;
+  --light:#f4f6f8;
+}
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:var(--light);
+  color:#333;
+  line-height:1.6;
+}
+header{
+  background:var(--primary);
+  color:#fff;
+  padding:30px 15px;
+  text-align:center;
+}
+nav{
+  background:var(--dark);
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+nav a{
+  color:#fff;
+  padding:12px 18px;
+  text-decoration:none;
+  font-weight:bold;
+}
+nav a:hover{background:#062f70;}
+section{
+  padding:30px;
+  margin:20px auto;
+  max-width:1100px;
+  background:#fff;
+  border-radius:8px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+h2{color:var(--primary);margin-top:0;}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+.grid div{
+  padding:15px;
+  background:#f9fafb;
+  border-radius:6px;
+  border-left:5px solid var(--primary);
+}
+footer{
+  background:var(--primary);
+  color:#fff;
+  text-align:center;
+  padding:15px;
+  margin-top:40px;
+}
+@media(max-width:600px){header h1{font-size:24px;}}
+</style>
+</head>
+<body>
+<header>
+<h1>Anda Municipality</h1>
+<p>Serving Citizens with Transparency & Development</p>
+</header>
+<nav>
+<a href="#about">About</a>
+<a href="#officials">Officials</a>
+<a href="#departments">Departments</a>
+<a href="#services">Services</a>
+<a href="#notices">Notices</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+<section id="about">
+<h2>About Anda Municipality</h2>
+<p>Anda Municipality is a local self-government body responsible for administration, infrastructure, and citizen welfare.</p>
+<p><strong>Established:</strong> [Year]<br><strong>Area:</strong> [Sq. km]<br><strong>Population:</strong> [Population]</p>
+</section>
+<section id="officials">
+<h2>Elected Representatives</h2>
+<div class="grid">
+<div><h3>Municipal President</h3><p>[Name]</p></div>
+<div><h3>Vice President</h3><p>[Name]</p></div>
+<div><h3>Chief Officer</h3><p>[Name]</p></div>
+</div>
+</section>
+<section id="departments">
+<h2>Municipal Departments</h2>
+<ul>
+<li>Health & Sanitation</li>
+<li>Water Supply</li>
+<li>Public Works</li>
+<li>Education</li>
+<li>Town Planning</li>
+<li>Revenue & Tax</li>
+</ul>
+</section>
+<section id="services">
+<h2>Citizen Services</h2>
+<div class="grid">
+<div>Birth & Death Certificates</div>
+<div>Property Tax Payment</div>
+<div>Water Connection</div>
+<div>Building Permission</div>
+<div>Waste Management</div>
+<div>Public Grievance System</div>
+</div>
+</section>
+<section id="notices">
+<h2>Notices & Announcements</h2>
+<ul>
+<li>📢 Property tax deadline – [Date]</li>
+<li>📢 Water maintenance – [Date]</li>
+<li>📢 Public meeting – [Date]</li>
+</ul>
+</section>
+<section id="projects">
+<h2>Development Projects</h2>
+<ul>
+<li>Road widening & street lighting</li>
+<li>Drainage and sanitation improvement</li>
+<li>Smart water management</li>
+<li>Public park development</li>
+</ul>
+</section>
+<section id="contact">
+<h2>Contact Us</h2>
+<p><strong>Address:</strong> Anda Municipal Office, [Address]<br><strong>Phone:</strong> [Phone]<br><strong>Email:</strong> [Email]<br><strong>Office Hours:</strong> 10:00 AM – 5:00 PM</p>
+</section>
+<footer>
+<p>© 2026 Anda Municipality | All Rights Reserved</p>
+</footer>
+</body>
+</html>
